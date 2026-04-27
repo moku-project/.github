@@ -6,10 +6,10 @@
 
 # [Moku](https://github.com/moku-app/Moku)
 
-
-[![Discord](https://img.shields.io/discord/1485151759511978077?style=flat&color=a8c4a8&labelColor=151515&label=discord)](https://discord.gg/x97hj8zR72)
-[![Release](https://img.shields.io/github/v/release/moku-app/Moku?style=flat&color=a8c4a8&labelColor=151515)](https://github.com/moku-app/Moku/releases/latest)
-[![License](https://img.shields.io/github/license/moku-app/Moku?style=flat&color=a8c4a8&labelColor=151515)](https://github.com/moku-app/Moku/blob/main/LICENSE)
+[![Release](https://www.shieldcn.dev/github/release/moku-app/Moku.svg?variant=secondary&size=default)](https://github.com/moku-app/Moku/releases/latest)
+[![Stars](https://www.shieldcn.dev/github/stars/moku-app/Moku.svg?variant=secondary&size=default)](https://github.com/moku-app/Moku)
+[![Forks](https://www.shieldcn.dev/github/forks/moku-app/Moku.svg?variant=secondary&size=default)](https://github.com/moku-app/Moku)
+[![Discord](https://www.shieldcn.dev/discord/members/x97hj8zR72.svg?variant=secondary&size=default)](https://discord.gg/x97hj8zR72)
 
 </div>
 
