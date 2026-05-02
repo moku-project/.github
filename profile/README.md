@@ -19,6 +19,3 @@ Our goal is simple: give every reader a great experience regardless of their pla
 
 We believe open-source software should be efficient, thoughtful, and built with the user in mind. Every decision, from the stack to the feature set, is made with that as our goal.
 
-## Projects
-
-[![moku-app/Moku - GitHub](https://github-readme-stats.vercel.app/api/pin/?username=moku-app&repo=Moku&bg_color=151515&text_color=c9d1d9&title_color=a8c4a8&icon_color=a8c4a8&border_radius=8&hide_border=true&description_lines_count=2)](https://github.com/moku-app/Moku)
