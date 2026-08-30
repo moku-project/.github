@@ -13,7 +13,7 @@
 
 </div>
 
-Moku is a free, open-source manga reader built for people who care about their tools. Powered by [Tauri](https://tauri.app) and [Suwayomi-Server](https://github.com/Suwayomi/Suwayomi-Server), it delivers native performance without the bloat — no Electron, no compromises.
+Moku is a free, open-source manga reader built for people who care about their tools. Powered by [Tauri](https://tauri.app) and [Tsunagu](https://github.com/moku-project/Tsunagu), it delivers native performance without the bloat — no Electron, no compromises.
 
 Our goal is simple: give every reader a great experience regardless of their platform or setup. Whether you're on Windows, Linux, or macOS, Moku is packaged to meet you where you are — winget, Flatpak, Nix, or a plain installer.
 
